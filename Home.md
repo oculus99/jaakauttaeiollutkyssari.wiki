@@ -1,79 +1,81 @@
 Jääkautta ei ollut ? wiki
 
-[[[Ei ollut kyllin kylmää]]]
++ Vastaväitteitä jääkauden kaatajille
 
-[[[Liian vähän kosteutta]]]
+[[Ei ollut kyllin kylmää]]
 
-[[[Jää ei liiku]]]
+[[Liian vähän kosteutta]]
 
-[[[Jää ei sula lumirajan yllä]]]
+[[Jää ei liiku]]
 
-[[[Jää ei sula Lapissa]]]
+[[Jää ei sula lumirajan yllä]]
 
-[[[Jäättömiä alueita Siperiassa]]]
+[[Jää ei sula Lapissa]]
 
-[[[Eläimet eivät kestäneet kylmää]]]
+[[Jäättömiä alueita Siperiassa]]
 
-[[[Mammutit olisivat kuolleet janoon]]]
+[[Eläimet eivät kestäneet kylmää]]
 
-[[[Mammuteille ei ollut kyllin heinää tundralla]]]
+[[Mammutit olisivat kuolleet janoon]]
 
-[[[Syvältä jäätiköstä löytynyt lentokoneen runko]]]
+[[Mammuteille ei ollut kyllin heinää tundralla]]
 
-[[[Lustosavet voivat syntyä nopeasti]]]
+[[Syvältä jäätiköstä löytynyt lentokoneen runko]]
 
-[[[Eteläisiä kasveja löydetty mammuteista]]]
+[[Lustosavet voivat syntyä nopeasti]]
 
-[[[Eteläisiä hyönteisiä jääkaudella]]]
+[[Eteläisiä kasveja löydetty mammuteista]]
 
-[[[Puita kasvoi mannerjään sisässä]]]
+[[Eteläisiä hyönteisiä jääkaudella]]
 
-[[[Mammutit kuolivat yhtä aikaa äkisti]]]
+[[Puita kasvoi mannerjään sisässä]]
 
-[[[Jääkauden jälkiä Afrikassa]]]
+[[Mammutit kuolivat yhtä aikaa äkisti]]
 
-[[[Maapallolla on ollut yleensä lämmintä]]]
+[[Jääkauden jälkiä Afrikassa]]
 
-
-
-
-[[[Akselikallistuman muutokset eivät selitä jääkausia]]]
-
-[[[Milankovicin jaksot eivät selitä jääkausia]]]
-
-[[[Tulivuorenpurkauksen pilvi ei selitä jääkausia]]]
-
-[[[Mannerliikunnot eivät selitä jääkausia]]]
+[[Maapallolla on ollut yleensä lämmintä]]
 
 
 
 
-[[[Maa painuu alas Tanskan seuduilla, ei nouse]]]
+[[Akselikallistuman muutokset eivät selitä jääkausia]]
 
-[[[Väärä silokallioiden uurteiden suunta]]]
+[[Milankovicin jaksot eivät selitä jääkausia]]
 
-[[[Mannerjäätikkö olisi silottanut Ruotsin]]]
+[[Tulivuorenpurkauksen pilvi ei selitä jääkausia]]
 
-[[[Tiedemiehet ovat papisto]]]
+[[Mannerliikunnot eivät selitä jääkausia]]
 
 
 
-[[[Mammuttien kasvit 1]]]
-[[[Mammuttien kasvit 2]]]
-[[[Mammuttien kasvit 3]]]
 
-+ Kreationismin ja älykkään suunnittelun kritiikkiä ja muutahttps://github.com/oculus99
+[[Maa painuu alas Tanskan seuduilla, ei nouse]]
 
-[[[Vanhoja luomistieteilijöiden väitteitä]]]
+[[Väärä silokallioiden uurteiden suunta]]
 
-[[[Älykäs suunnittelu ja kreationismi]]]
+[[Mannerjäätikkö olisi silottanut Ruotsin]]
 
-[[[Sytokromi c ja evoluutio]]]
+[[Tiedemiehet ovat papisto]]
+
+
+
+[[Mammuttien kasvit 1]]
+[[Mammuttien kasvit 2]]
+[[Mammuttien kasvit 3]]
+
++ Kreationismin ja älykkään suunnittelun kritiikkiä ja muuta
+
+[[Vanhoja luomistieteilijöiden väitteitä]]
+
+[[Älykäs suunnittelu ja kreationismi]]
+
+[[Sytokromi c ja evoluutio]]
 
 + Aiheesta muualla
 
-[[[Jääkausivastaista kirjallisuutta]]]
+[[Jääkausivastaista kirjallisuutta]]
 
-[[[Jääkausilinkkejä puolesta ja vastaan]]]
+[[Jääkausilinkkejä puolesta ja vastaan]]
 
-[[[Aiheesta suomenkielisessä wikissä]]] 
+[[Aiheesta suomenkielisessä wikissä]] 
